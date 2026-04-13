@@ -72,8 +72,8 @@ jupyter notebook notebook.ipynb
 
 ## 🙋 Author
 
-- **Name:** Your Name
-- **GitHub:** [@your-username](https://github.com/your-username)
+- **Name:**   Pancholi Khushi Hemendrakumar
+- **GitHub:** [@Khushipancholi](https://github.com/your-Khushipancholi)
 
 ---
 
